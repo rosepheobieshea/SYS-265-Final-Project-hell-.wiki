@@ -19,4 +19,21 @@
 * util-fortgoblins IP: 10.0.5.14/24
 ****
 #### **Networking Diagram**
+![image](https://github.com/user-attachments/assets/be2ce86c-155d-4029-a3fe-652ffab05b8e)
+<br></br>
+| Component            | Hostname           | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |
+|----------------------|--------------------|------------------|----------------------|---------------------------------------------------|--------------------------------|
+| Firewall            | fw-fortgoblins     | WAN: 10.0.17.100/24 LAN: 10.0.5.2/24 | FreeBSD                  | Network security & traffic routing                 | All systems                     |
+| Domain Controller 1   | dc1-fortgoblins    | 10.0.5.5/24      | Windows Server Core  | Primary Active Directory Domain Services         | Workstations, Management Servers |
+| Domain Controller 2   | dc2-fortgoblins    | 10.0.5.6/24      | Windows Server Core  | Redundant Active Directory Domain Services       | Workstations, Management Servers |
+| DHCP Server 1        | dhcp1-fortgoblins  | 10.0.5.12/24     | Windows Server Core  | Primary DHCP Role                                | All systems                     |
+| DHCP Server 2        | dhcp2-fortgoblins  | 10.0.5.13/24     | Windows Server Core  | Redundant DHCP Role                             | All systems                     |
+| Distributed File Server 1        | dfs1-fortgoblins   | 10.0.5.51/24     | Windows Server Core  | Primary File and Storage Services               | Workstations, Management Servers |
+| Distributed File Server 2        | dfs2-fortgoblins   | 10.0.5.52/24     | Windows Server Core  | Redundant File and Storage Services             | Workstations, Management Servers |
+| Utility Server     | util-fortgoblins   | 10.0.5.14/24     | CentOS               | Ansible Configuration Management                | Workstations, Management Servers, Potentially other systems?              |
+| Docker Host       | docker-fortgoblins | 10.0.5.50/24     | CentOS               | Containerized Applications and Services         |   |
+| Workstation 1       | w1-fortgoblins     | 10.0.5.101/24    | Windows OS           | End-user applications                          |  |
+| Workstation 2       | w2-fortgoblins     | 10.0.5.102/24    | Windows OS           | End-user applications                          |  |
+| Management Server | mgmt1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Administrative tools                           | Workstations |
+| Management Server | mgmt2-fortgoblins  | 10.0.5.11/24     | Windows OS           | Redundant Administrative tools                           | Workstations |
 

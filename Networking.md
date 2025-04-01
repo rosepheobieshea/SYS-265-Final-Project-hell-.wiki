@@ -16,7 +16,7 @@
 * docker-fortgoblins IP: 10.0.5.50/24
 * dfs1-fortgoblins IP: 10.0.5.51/24
 * dfs2-fortgoblins IP: 10.0.5.52/24
-* util-fortgoblins IP: 10.0.5.13/24
+* util-fortgoblins IP: 10.0.5.14/24
 ****
 #### **Networking Diagram**
 

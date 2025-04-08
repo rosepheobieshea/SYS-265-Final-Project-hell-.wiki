@@ -20,7 +20,10 @@ Build documentation for each system involved:
 
 Build RVTM that is in progress for each system
 * https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#rvtm-table
-Build Network Diagram with relevant details and design via
+
+<br></br>
+
+Build Network Diagram with relevant details and design via PlantText
 * IPs, Hostnames, OS's, Services (some servers might have 2+ services, so include them as well)
 * https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#rvtm-table
 
@@ -34,35 +37,40 @@ Quick Video proving:
 * All Team Members present on their GitHub repo portions referencing their features listed above
 ***
 #### **Build Documentation**
-fw, w1, w2, and dc1 all have a snapshot after basic config but before domain creation
+fw, w1, w2, and dc1 all have a snapshot after basic config but before domain creation \
+m1 has a snapshot after ADDS and domain connectivity was confirmed
 
 **Initial Configuration:** \
 fw: \
-Added a new Network adapter \
-Net adapter 1: Connected to the WAN \
-10.0.17.100 \
-upstream: 10.0.17.2 \
-Net adapter 2: Connected to the LAN \
-10.0.5.2 
+* Added a new Network adapter \
+  * Net adapter 1: Connected to the WAN \
+    * 10.0.17.100 \
+    * upstream: 10.0.17.2 \
+  * Net adapter 2: Connected to the LAN \
+    * 10.0.5.2 
+![image](https://github.com/user-attachments/assets/ee146d70-da3d-433b-9aa6-ea11ccc98ab3) \
+![image](https://github.com/user-attachments/assets/a250c5df-fd80-4e65-9291-dc132456fcda)
 
 w1: \
-On the LAN \
-Hostname: w1-fortgoblins (fortnitegoblins was too long ☹️) \
-File Explorer > This PC > Properties > Change Settings > To rename this PC… > w1-fortgoblins \
-Named local admin: fortgoblins-loc \
-Search: lusrmgr.msc > Users > New User \
-User name: fortgoblins-loc \
-Full name: Local FortGoblin Adm \
-Password: w3ar3f0rtnit3 \
-Member of: Administrators \
-Restarted PC \
-Logged in: fortgoblins-loc \
-IP Address: 10.0.5.101 \
-subnet: 255.255.255.0 \
-gateway: 10.0.5.2 \
-preferred DNS server: 10.0.5.2 \
+* On the LAN \
+* Hostname: w1-fortgoblins (fortnitegoblins was too long ☹️) \
+  * File Explorer > This PC > Properties > Change Settings > To rename this PC… > w1-fortgoblins \
+* Named local admin: fortgoblins-loc \
+* Search: lusrmgr.msc > Users > New User \
+  * User name: fortgoblins-loc \
+  * Full name: Local FortGoblin Adm \
+  * Password: w3ar3f0rtnit3 \
+  * Member of: Administrators \
+  * ![image](https://github.com/user-attachments/assets/699ae2ee-a468-44c7-8090-906e3f0eb1a6)
+* Restarted PC \
+* Logged in: fortgoblins-loc \
+* IP Address: 10.0.5.101 \
+  * subnet: 255.255.255.0 \
+  * gateway: 10.0.5.2 \
+  * preferred DNS server: 10.0.5.5, secondary DNS server 10.0.5.6 \
+  * ![image](https://github.com/user-attachments/assets/0ecfa301-ca57-469f-b784-de658e0f7caa)
 
-fw final config: \
+fw pfSense Config: \
 Accessed pfSense via https://10.0.5.2 \
 hostname: fw-fortgoblins \
 domain: fortgoblins.local \

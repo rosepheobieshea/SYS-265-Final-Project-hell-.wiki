@@ -7,7 +7,9 @@ GitHub repo must include:
 * Issues
 * Milestones
 * Boards
+
 <br></br>
+
 Build documentation for each system involved:
 * fw
 * w1 and w2

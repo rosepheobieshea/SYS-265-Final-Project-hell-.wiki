@@ -31,7 +31,7 @@ fw, w1, w2, and dc1 all have a snapshot after basic config but before domain cre
 m1 has a snapshot after ADDS and domain connectivity was confirmed
 
 **Initial Configuration:** \
-fw: \
+fw: 
 * Added a new Network adapter 
   * Net adapter 1: Connected to the WAN 
     * 10.0.17.100 
@@ -41,7 +41,7 @@ fw: \
 ![image](https://github.com/user-attachments/assets/ee146d70-da3d-433b-9aa6-ea11ccc98ab3) \
 ![image](https://github.com/user-attachments/assets/a250c5df-fd80-4e65-9291-dc132456fcda)
 
-w1: \
+w1: 
 * On the LAN 
 * Hostname: w1-fortgoblins (fortnitegoblins was too long ☹️) 
   * File Explorer > This PC > Properties > Change Settings > To rename this PC… > w1-fortgoblins 
@@ -60,7 +60,7 @@ w1: \
   * preferred DNS server: 10.0.5.5, secondary DNS server 10.0.5.6 
   * ![image](https://github.com/user-attachments/assets/0ecfa301-ca57-469f-b784-de658e0f7caa)
 
-fw pfSense Config: \
+fw pfSense Config: 
 * Accessed pfSense via https://10.0.5.2 on w1 
 * hostname: fw-fortgoblins 
 * domain: fortgoblins.local 
@@ -70,7 +70,7 @@ fw pfSense Config: \
 * ![image](https://github.com/user-attachments/assets/b420eb81-6bf0-40e6-9602-f33bed8925e5)
 * ![image](https://github.com/user-attachments/assets/bf5883a2-9c48-4362-bdbb-882849a5b158)
 
-w2: \
+w2: 
 * On the LAN 
 * Hostname: w2-fortgoblins 
   * File Explorer > This PC > Properties > Change Settings > To rename this PC… > w2-fortgoblins 
@@ -88,8 +88,8 @@ w2: \
   * preferred DNS server: 10.0.5.5, secondary DNS server 10.0.5.6 
   * ![image](https://github.com/user-attachments/assets/a5891604-d8a8-4928-927b-08d109aa1632)
 
-**AD DS Services:** \
-dc1: \
+**AD DS Services:** <br></br>
+dc1: 
 * On the LAN 
 * Local administrator pw:  [redacted] 
 * sconfig 
@@ -108,7 +108,7 @@ Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 Install-ADDSForest -DomainName fortgoblins.local
 ```
 
-dc2: \
+dc2: 
 * On the LAN 
 * Local administrator pw:  [redacted] 
 * sconfig 
@@ -147,7 +147,7 @@ Change domain > fortgoblins.local
   * ![image](https://github.com/user-attachments/assets/f888cb7d-29ac-4226-b5db-635518797997)
 * Create admin account in domain. sign out and back in. 
 
-dc2 round 2 \
+dc2 round 2 
 * Join the domain 
 ```
 Add-Computer -DomainName "fortgoblins.local"

@@ -19,7 +19,7 @@
 * util-fortgoblins IP: 10.0.5.14/24
 ****
 #### **Networking Diagram**
-![image](https://github.com/user-attachments/assets/be2ce86c-155d-4029-a3fe-652ffab05b8e)
+![image](https://github.com/user-attachments/assets/0b411a9a-a10c-4527-bd0c-ed89018a0971)
 <br></br>
 #### **RVTM Table**
 | Component            | Hostname           | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |
@@ -35,6 +35,6 @@
 | Docker Host       | docker-fortgoblins | 10.0.5.50/24     | CentOS               | Containerized Applications and Services         |   |
 | Workstation 1       | w1-fortgoblins     | 10.0.5.101/24    | Windows OS           | End-user applications                          |  |
 | Workstation 2       | w2-fortgoblins     | 10.0.5.102/24    | Windows OS           | End-user applications                          |  |
-| Management Server | mgmt1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Administrative tools                           | Workstations |
-| Management Server | mgmt2-fortgoblins  | 10.0.5.11/24     | CentOS           | Redundant Administrative tools                           | Workstations |
+| Management Server | m1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Administrative tools                           | Workstations |
+| Management Server | m2-fortgoblins  | 10.0.5.11/24     | CentOS           | Redundant Administrative tools                           | Workstations |
 

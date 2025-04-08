@@ -36,5 +36,5 @@
 | Workstation 1       | w1-fortgoblins     | 10.0.5.101/24    | Windows OS           | End-user applications                          |  |
 | Workstation 2       | w2-fortgoblins     | 10.0.5.102/24    | Windows OS           | End-user applications                          |  |
 | Management Server | mgmt1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Administrative tools                           | Workstations |
-| Management Server | mgmt2-fortgoblins  | 10.0.5.11/24     | Windows OS           | Redundant Administrative tools                           | Workstations |
+| Management Server | mgmt2-fortgoblins  | 10.0.5.11/24     | CentOS           | Redundant Administrative tools                           | Workstations |
 

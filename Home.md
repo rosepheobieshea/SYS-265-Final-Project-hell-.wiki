@@ -39,7 +39,7 @@ Your team is going to build a medium-sized enterprise from scratch for a client 
 * [Milestone01 - Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)
   * [Objectives](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation#objectives)
   * [Build Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation#objectives)
-* [Milestone02 - Documentation(https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
+* [Milestone02 - Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
   * [Objectives](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
   * [Build Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
 

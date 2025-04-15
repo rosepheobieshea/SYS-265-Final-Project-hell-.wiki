@@ -142,3 +142,30 @@ Quick Video proving:
     * Log into util with displayed domain user
 
 * **m2 is set up as Ansible controller**
+* create the "deployer" account on m2, dhcp1, and dhcp2 (ansible controller and 2 nodes)
+  * `sudo adduser deployer`
+  * `user passwd deployer` (if not automatically prompted for pw)
+    * pw: [redacted]
+  * `usermod -aG wheel/sudo deployer` (different on ubuntu vs rocky...)
+  * testing
+    * `groups deployer`
+    * `sudo su - deployer`
+    * `sudo -i` as deployer
+* passwordless ssh & elevation
+  * on all 3 machines...
+    * `cd /etc/sudoer.d`
+    * `sudo vi fortgoblins`
+    * ![image](https://github.com/user-attachments/assets/c53e99d0-f548-4a1f-becf-8e31e390a662)
+  * on m2
+    * `ssh-keygen -t rsa -C sys265`
+      * No passphrase
+    * `eval $(ssh-agent)`
+    * `ssh-add -t 14400`
+    * `ssh-copy-id deployer@dhcp2-fortgoblins && ssh-copy-id deployer@dhcp1-fortgoblins`
+  * Test:
+    * ssh deployer@dhcp1-fortgoblins
+    * ssh deployer@dhcp2-fortgoblins
+* Install Ansible
+  * `sudo apt install ansible sshpass python3-paramiko`
+  * directory structure and testing moment
+  * ![image](https://github.com/user-attachments/assets/f1ba3af1-3e9b-4e0d-9c8d-ad931a06db1b)

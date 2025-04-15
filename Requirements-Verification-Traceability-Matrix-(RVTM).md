@@ -16,5 +16,9 @@
 | Management Server | m1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Windows Administrative tools                           | Workstations |
 | Management Server | m2-fortgoblins  | 10.0.5.11/24     | Ubuntu Linux           | Linux Administrative tools, Ansible Controller                           | Workstations |
 
-
+| First Header  | Second Header | First Header  | Second Header |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 

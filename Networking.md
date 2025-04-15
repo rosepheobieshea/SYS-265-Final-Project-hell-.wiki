@@ -19,7 +19,7 @@
 * util-fortgoblins IP: 10.0.5.14/24
 ****
 #### **Networking Diagram**
-![image](https://github.com/user-attachments/assets/0b411a9a-a10c-4527-bd0c-ed89018a0971)
+!![image](https://github.com/user-attachments/assets/7ff3ee56-0497-4089-b832-9d5de7f28caf)
 <br></br>
 #### **RVTM Table**
 | Component            | Hostname           | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |

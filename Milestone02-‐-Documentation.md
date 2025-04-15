@@ -115,31 +115,30 @@ Quick Video proving:
   * adduser fortnitegoblins-adm
   * passwd fortnitegoblins-adm
   * usermod -aG wheel fortnitegoblins-adm
-#### **Test Documentation**
-- **Redundant DHCP sevrices**
-	- On ws1 show autmatic ip configuration, release dhcp lease, and then renew
-		-
-		  ```
-		  ipconfig /all
-		  ipconfig /release
-		  ipconfig /renew
-		  ipconfig /all
-		  ```
-	- Then shutdown either DHCP1 or DHCP2. On the surviving server show logs showing heartbeat signal is lost
-		- `systemctl status kea-dhcp4.service`
-	- On ws1 release current ip address and renew
-		-
-		  ```
-		  ipconfig /release
-		  ipconfig /renew
-		  ipconfig /all
-		  ```
-	- On the surviving DHCP server show the logs to show the dhcp request and continual lack of hearbeats
-		- `systemctl status kea-dhcp4.service`
-	- Bring back up the other DHCP server and then show logs to show them resyncing databases
-		- `systemctl status kea-dhcp4.service`
-- **Util is domain joined**
-	- Show user to be used in Active Directory user manager
-	- Log into util with displayed domain user
-- **m2 is set up as Ansible controller**
-	-
+#### **Test Documentation** 
+* **Redundant DHCP sevrices** 
+    * On ws1 show autmatic ip configuration, release dhcp lease, and then renew 
+      ```
+      ipconfig /all
+      ipconfig /release
+      ipconfig /renew
+      ipconfig /all
+      ```
+    * Then shutdown either DHCP1 or DHCP2. On the surviving server show logs showing heartbeat signal is lost \
+    `systemctl status kea-dhcp4.service` 
+    * On ws1 release current ip address and renew 
+      ```
+      ipconfig /release
+      ipconfig /renew
+      ipconfig /all
+      ```
+    * On the surviving DHCP server show the logs to show the dhcp request and continual lack of hearbeats \
+    `systemctl status kea-dhcp4.service` 
+    * Bring back up the other DHCP server and then show logs to show them resyncing databases \
+    `systemctl status kea-dhcp4.service` 
+
+* **Util is domain joined** 
+    * Show user to be used in Active Directory user manager 
+    * Log into util with displayed domain user
+
+* **m2 is set up as Ansible controller**

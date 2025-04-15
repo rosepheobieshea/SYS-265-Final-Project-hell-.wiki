@@ -44,7 +44,52 @@ Quick Video proving:
 ***
 #### **Build Documentation**
 * dhcp1 and dhcp2
-  * stuff goes here
+  * Network Configuration
+    * assign ip addresses:
+      * DHCP1: 10.0.5.12
+      * DHCP2: 10.0.5.13
+    * DNS: 10.0.5.5 and 10.0.5.6
+    * Default Gateway: 10.0.5.2
+    * hostnames:
+      * DHCP1: dhcp1-forgoblins
+      * DHCP2: dhcp2-forgoblins
+
+  * Kea DHCP server and dependencies install
+    * Install isc official repo \
+`curl -1sLf 'https://dl.cloudsmith.io/public/isc/kea-2-6/setup.rpm.sh' | sudo -E bash`
+
+    * Install and enable EPEL \
+`dnf config-manager --set-enabled powertools` \
+`dnf install epel-release` \
+`crb enable`
+
+    * Install Kea \
+`dnf install isc-kea`
+
+  * Kea configuration
+    * Allow necessary ports through firewall \
+`firewall-cmd --allow-port=67/udp --permanent` \
+`firewall-cmd --allow-port=8000/tcp --permanent`
+
+    * Import configuration file from github \
+`git clone https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-.git` 
+
+    * Copy "SYS-265 dhcp1 server conf" to /etc/kea and rename it "kea-dhcp4.conf" \
+    * **Note**: For DHCP2 make sure to change the following line(46): \
+`"this-server-name": "dhcp1-fortgoblins",` \
+    to \
+`"this-server-name": "dhcp2-fortgoblins",` 
+
+    * Enable and start Kea \
+`systemctl enable kea-dhcp4` \
+`systemctl start kea-dhcp4` \ 
+`systemctl status kea-dhcp4` 
+
+  * If HA setup is succesful, servers should be able to send heartbeats to one another. See example log example below:
+![image](https://github.com/user-attachments/assets/327d2e89-e483-449b-8486-5390a5e2f1d2)
+
+
+
 * m2
   * ip, user, and hostname setup
   * `sudo vi /etc/netplan/00-installer-config.yaml`

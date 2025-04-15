@@ -5,25 +5,36 @@ GitHub repo must include:
 * Issues
 * Milestones
 * Boards 
-\
+
+<br></br>
 Build documentation for each system involved:
+<br></br>
 * fw
 * w1 and w2
 * m1 and m2
 * dc1 and dc2
+
+<br></br>
 [new]
+<br></br>
 * dhcp1 and dhcp2
 * m2
 * util
-\
+
+<br></br>
 Update RVTM that is in progress for each system
+<br></br>
 * https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#rvtm-table
-\
+
+<br></br>
 Update Network Diagram with relevant details and design via https://www.planttext.com/
+<br></br>
 * IPs, Hostnames, OS's, Services (some servers might have 2+ services, so include them as well)
 * https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#rvtm-table
-\
+
+<br></br>
 Quick Video proving:
+<br></br>
 * Redundant Linux DHCP works
 * Ansible Controller and nodes are configured
 * Util is domain joined

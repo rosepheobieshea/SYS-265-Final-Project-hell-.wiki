@@ -1,6 +1,6 @@
 
 #### **RVTM Table**
-| Component            | Hostname           | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |
+| Requirement | Description | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |
 |----------------------|--------------------|------------------|----------------------|---------------------------------------------------|--------------------------------|
 | Firewall            | fw-fortgoblins     | WAN: 10.0.17.100/24 LAN: 10.0.5.2/24 | FreeBSD                  | Network security & traffic routing                 | All systems                     |
 | Domain Controller 1   | dc1-fortgoblins    | 10.0.5.5/24      | Windows Server Core 2019  | Primary Active Directory Domain Services         | Workstations, Management Servers |

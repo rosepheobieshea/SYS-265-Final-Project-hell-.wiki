@@ -23,7 +23,7 @@ Change domain > fortgoblins.local
   * ![image](https://github.com/user-attachments/assets/f888cb7d-29ac-4226-b5db-635518797997)
 * Create admin account in domain. sign out and back in. 
 
-DNS Configuration:
+### DNS Configuration:
 
 Created forward and reverse lookup zones via DNS Manager on mgmt1 for: \
 * DC1 (10.0.5.5) 

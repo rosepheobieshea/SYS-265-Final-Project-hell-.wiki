@@ -1,4 +1,8 @@
 These are all the devices in our ecosystem!
+
+#### **Networking Diagram**
+!![image](https://github.com/user-attachments/assets/7ff3ee56-0497-4089-b832-9d5de7f28caf)
+
 ***
 
 ## [DC1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC1)

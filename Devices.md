@@ -1,4 +1,4 @@
-These are all the device configurations including the the following information:
+These are all the device configurations including the following information:
 
 - Hostname
 
@@ -15,6 +15,9 @@ These are all the device configurations including the the following information:
 
 
 ### DC1
+ 
+| Hostname | IP Address | Component  | Operating System  | Services Provided |
+|----------|------------|------------|-------------------|-------------------|
 
 
 

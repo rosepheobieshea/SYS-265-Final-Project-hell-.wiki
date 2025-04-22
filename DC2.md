@@ -21,7 +21,7 @@ Network Settings
       * ![image](https://github.com/user-attachments/assets/5a7cb94b-25b6-4b52-a5e6-764fefbcde76)
 
 
-Join the domain:
+### Join the domain:
 
 
 ```

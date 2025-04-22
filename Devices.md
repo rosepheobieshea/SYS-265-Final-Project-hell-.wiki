@@ -1,4 +1,4 @@
-These are all the device configurations including the following information:
+These are all the device configurations including the the following information:
 
 - Hostname
 
@@ -30,6 +30,68 @@ These are all the device configurations including the following information:
 
 
 ### DFS1
+
+
+
+***
+
+### DFS2
+
+
+
+***
+
+### DHCP1
+
+
+
+***
+
+### DHCP2
+
+
+
+***
+
+### DOCKER
+
+
+
+***
+
+
+### FW
+
+
+
+***
+
+### MGMT1
+
+
+
+***
+
+### MGMT2
+
+
+
+***
+
+
+### UTIL
+
+
+
+***
+
+### W1
+
+
+
+***
+
+### W2
 
 
 

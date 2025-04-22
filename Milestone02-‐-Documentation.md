@@ -152,7 +152,7 @@ Quick Video proving:
     * `sudo su - deployer`
     * `sudo -i` as deployer
 * passwordless ssh & elevation
-  * on all 3 machines...
+  * on all 3 machines (m2, dhcp1 & 2) ...
     * `cd /etc/sudoer.d`
     * `sudo vi fortgoblins`
     * ![image](https://github.com/user-attachments/assets/c53e99d0-f548-4a1f-becf-8e31e390a662)

@@ -38,3 +38,11 @@
 * `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
 * `ssh rose.davis-adm@fortgoblins.local@m2-fortgoblins`
 * ![image](https://github.com/user-attachments/assets/364e1c60-5692-47c6-81a8-679c64505986)
+
+### Some Initial Testing
+* Linux pings
+  * ![image](https://github.com/user-attachments/assets/3cd869af-8d2d-4e65-ac16-03d094f1f328)
+  * had to figure out how to avoid SSHing to my own machine by using localhost
+  * ![image](https://github.com/user-attachments/assets/beba0f74-3e6e-4a27-ab2c-856a0161f94a)
+* Windows pings
+ * ![image](https://github.com/user-attachments/assets/abb86f10-0953-46c7-813c-43fabab390dc)

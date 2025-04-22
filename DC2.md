@@ -23,7 +23,7 @@ Network Settings
 
 Join the domain:
 
-* Join the domain 
+
 ```
 Add-Computer -DomainName "fortgoblins.local"
 ```

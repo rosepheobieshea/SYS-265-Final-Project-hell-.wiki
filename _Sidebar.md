@@ -6,8 +6,6 @@
 
 # 🦀 [Devices](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Devices)
 
-* [Networking](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking)
-
 # 🪼 [RVTM ](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Requirements-Verification-Traceability-Matrix-(RVTM))
 
 # 🐟 [Project Board](https://github.com/users/rosepheobieshea/projects/2)

@@ -34,6 +34,6 @@ Created forward and reverse lookup zones via DNS Manager on mgmt1 for: \
 * W1 (10.0.5.101) 
 * W2 (10.0.5.102) 
 * ![image](https://github.com/user-attachments/assets/9550fe1e-b514-49ae-806f-7d47d36811f1)
-\
+
 
 ## Testing 

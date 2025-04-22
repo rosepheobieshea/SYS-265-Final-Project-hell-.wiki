@@ -66,14 +66,19 @@ These are all the device configurations including the following information:
 
 ### DOCKER
 
-
+| Hostname           | IP Address   | Component    |  Operating System           
+|--------------------|--------------|--------------|-------------------|
+| docker-fortgoblins | 10.0.5.50/24 | Docker Host  | Ubuntu Linux  
 
 ***
 
 
 ### FW
 
-
+| Hostname       | IP Address          | Component    |  Operating System           
+|----------------|---------------------|--------------|-------------------|
+| fw-fortgoblins | WAN: 10.0.17.100/24 | Firewall     | FreeBSD  
+|----------------| LAN: 10.0.5.2/24    |--------------|-------------------|
 
 ***
 

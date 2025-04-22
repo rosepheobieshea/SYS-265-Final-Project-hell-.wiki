@@ -1,6 +1,6 @@
 # 🐠 [Home](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki)
 
- ## [Networking](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking)
+[Networking](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking)
 
 # 🦐 [Milestone 1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)
 

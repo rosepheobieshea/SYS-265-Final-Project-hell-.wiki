@@ -17,12 +17,18 @@
     * ![image](https://github.com/user-attachments/assets/e3830eb2-4a92-4f4d-913d-401c96499fa6)
   * `sudo adduser fortnitegoblins-adm`
   * `sudo usermod -aG sudo fortnitegoblins-adm`
-  * join domain
+
+Join domain
   * `sudo apt-get update`
   * `sudo apt install realmd samba`
   * `sudo realm discover fortgoblins.local`
   * `install necessary packages`
   * `sudo realm join fortgoblins.local`
+
+Install Ansible:
+ * `sudo apt install ansible sshpass python3-paramiko`
+  * directory structure and testing moment
+  * ![image](https://github.com/user-attachments/assets/f1ba3af1-3e9b-4e0d-9c8d-ad931a06db1b)
 
 ## Testing
 

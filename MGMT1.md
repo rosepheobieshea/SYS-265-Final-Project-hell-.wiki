@@ -6,6 +6,8 @@
 
 ## Build Documentation
 
+### Domain Join
+
 * Join to fortgoblins.local domain 
   * Control Panel > System & Security > System > Change settings under Computer name, domain, and workgroup settings
 Change domain > fortgoblins.local

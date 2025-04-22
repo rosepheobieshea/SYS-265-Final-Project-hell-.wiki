@@ -84,31 +84,42 @@ These are all the device configurations including the following information:
 
 ### MGMT1
 
-
+| Hostname       | IP Address   | Component            |  Operating System           
+|----------------|--------------|----------------------|-------------------|
+| m1-fortgoblins | 10.0.5.10/24 | Management Server 1  | Windows OS  
 
 ***
 
 ### MGMT2
 
-
+| Hostname       | IP Address   | Component            |  Operating System           
+|----------------|--------------|----------------------|-------------------|
+| m2-fortgoblins | 10.0.5.11/24 | Management Server 2  | Windows OS  
 
 ***
 
 
 ### UTIL
 
-
+| Hostname         | IP Address   | Component       |  Operating System           
+|------------------|--------------|-----------------|-------------------|
+| util-fortgoblins | 10.0.5.14/24 | Utility Server  | CentOS
 
 ***
 
 ### W1
 
+| Hostname       | IP Address    | Component              |  Operating System           
+|----------------|---------------|------------------------|-------------------|
+| w1-fortgoblins | 10.0.5.101/24 | Windows Workstation 1  | Windows OS
 
 
 ***
 
 ### W2
 
-
+| Hostname       | IP Address    | Component              |  Operating System           
+|----------------|---------------|------------------------|-------------------|
+| w2-fortgoblins | 10.0.5.102/24 | Windows Workstation 2  | Windows OS
 
 ***

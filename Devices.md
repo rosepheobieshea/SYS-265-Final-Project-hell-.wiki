@@ -14,7 +14,7 @@ These are all the device configurations including the following information:
 ### DC1
  
 | Hostname        | IP Address  | Component          | Operating System           
-|-----------------|-------------|--------------------|---------------------------|
+|-----------------|-------------|--------------------|---------------------------
 | dc1-fortgoblins | 10.0.5.5/24 | Domain Controller 1| Windows Server Core 2019  
 
 

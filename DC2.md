@@ -1,6 +1,8 @@
 ## Configuration
 
-
+| Hostname        | IP Address  | Component          | Operating System           
+|-----------------|-------------|--------------------|---------------------------|
+| dc2-fortgoblins | 10.0.5.6/24 | Domain Controller 2| Windows Server Core 2019  
 
 
 ## Build Documentation

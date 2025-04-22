@@ -26,7 +26,7 @@
 
 ## Testing
 
-* **m2 is set up as Ansible controller**
+**m2 is set up as Ansible controller**
 * create the "deployer" account on m2, dhcp1, and dhcp2 (ansible controller and 2 nodes)
   * `sudo adduser deployer`
   * `user passwd deployer` (if not automatically prompted for pw)

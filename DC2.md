@@ -19,3 +19,21 @@ Network Settings
       * Computer Name:  dc2-fortgoblins 
       * Manual Windows Update 
       * ![image](https://github.com/user-attachments/assets/5a7cb94b-25b6-4b52-a5e6-764fefbcde76)
+
+
+Join the domain:
+
+* Join the domain 
+```
+Add-Computer -DomainName "fortgoblins.local"
+```
+* Authenticate with new domain admin account 
+* Restart 
+* On m1 go to Add Roles and Features> Select dc2> Install AD DS Services 
+  * In deployment configuration select the following options: 
+    * Check Add a domain to an existing domain (fortgoblins.local) 
+    * Check DNS server and Global Catalog. Assign a DSRM password 
+    * Ignore DNS warning 
+    * Replicate from dc1-fortgoblins.fortgoblins.local 
+    * Run prerequisite check and install 
+

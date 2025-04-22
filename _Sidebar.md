@@ -3,5 +3,5 @@
 
 [Milestone 2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
 
-Devices
+[Devices](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Devices)
 

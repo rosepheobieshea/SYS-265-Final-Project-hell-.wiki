@@ -1,5 +1,9 @@
 #### **Project Overview**
 Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your integration efforts to a client manager as part of user acceptance testing in a series of milestones.  
+
+![Minions](https://github.com/user-attachments/assets/e76b3d48-6595-41a8-83c0-1d82c15f5ab0)
+
+
 ***
 #### **Milestones**
 **Milestone 1:**

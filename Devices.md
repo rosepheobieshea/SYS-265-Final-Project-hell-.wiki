@@ -1,53 +1,53 @@
 These are all the devices in our ecosystem!
 ***
 
-# [DC1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC1)
+## [DC1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC1)
 
-***
 
-# [DC2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC2)
-***
 
-# [DFS1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DFS1)
+## [DC2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC2)
 
-***
 
-# [DFS2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DFS2)
+## [DFS1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DFS1)
 
-***
 
-# [DHCP1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DHCP1)
 
-***
+## [DFS2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DFS2)
 
-# [DHCP2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DHCP2)
 
-***
 
-# [DOCKER](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DOCKER)
+## [DHCP1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DHCP1)
 
-***
 
-# [FW](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/FW)
 
-***
+## [DHCP2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DHCP2)
 
-# [MGMT1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT1)
 
-***
 
-# [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2)
+## [DOCKER](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DOCKER)
 
-***
 
-# [UTIL](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/UTIL)
 
-***
+## [FW](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/FW)
 
-# [W1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/W1)
 
-***
 
-# [W2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/W2)
+## [MGMT1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT1)
+
+
+
+## [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2)
+
+
+
+## [UTIL](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/UTIL)
+
+
+
+## [W1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/W1)
+
+
+
+## [W2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/W2)
 
 

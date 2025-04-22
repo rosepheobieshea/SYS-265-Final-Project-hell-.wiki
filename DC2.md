@@ -1,0 +1,19 @@
+## Configuration
+
+
+
+
+## Build Documentation
+
+* On the LAN 
+* Local administrator pw:  [redacted] 
+* sconfig 
+  * Change network configuration: 8) network settings > 1) select available network adapters > 1) set adapter network address > set IP, netmask, default gateway. Select 2) Set DNS servers to add DNS 
+Network Settings 
+    * IP:  10.0.5.6 
+      * Netmask: 255.255.255.0 
+      * Gateway: 10.0.5.2 
+      * Preferred DNS: 10.0.5.5 
+      * Computer Name:  dc2-fortgoblins 
+      * Manual Windows Update 
+      * ![image](https://github.com/user-attachments/assets/5a7cb94b-25b6-4b52-a5e6-764fefbcde76)

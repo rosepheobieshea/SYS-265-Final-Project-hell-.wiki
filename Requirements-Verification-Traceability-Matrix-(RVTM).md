@@ -24,7 +24,7 @@
 | 🌿🌿🌿🌿 | 🌿🌿🌿 | 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿 | 🌿 | 🌿🌿🌿 |
 | 12		| [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2) | Use Ansible to install a yum package  | [1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Test-12) | ❌
 | 🌿🌿🌿🌿 | 🌿🌿🌿 | 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿 | 🌿 | 🌿🌿🌿 |
-| 13		| [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2) | Use Ansible to add a new Linux local user can be an SSH user or one with a password  | 1 | ❌
+| 13		| [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2) | Use Ansible to add a new Linux local user can be an SSH user or one with a password  | [1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Test-13) | ❌
 | 🌿🌿🌿🌿 | 🌿🌿🌿 | 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿 | 🌿 | 🌿🌿🌿 |
 | 14		| [MGMT2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/MGMT2), [W1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/W1)  | Use Ansible to add a new Windows domain user  | 1 -  2 | ❌
 | 🌿🌿🌿🌿 | 🌿🌿🌿 | 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿 | 🌿 | 🌿🌿🌿 |

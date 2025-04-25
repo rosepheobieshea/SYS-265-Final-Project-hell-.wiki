@@ -16,7 +16,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
       - MGMT1
 4. Open Server Manager on MGMT1
 5. Go to Active Directory Users & Computers
-6. Attempt to edit the group of user Bob
+6. Attempt to add new user to the domain
 
 ## Video:
 

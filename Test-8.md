@@ -9,9 +9,6 @@ Create a Domain Group Policy that allows W1 + W2 to remote desktop between one a
 ### Test:
 
 
-
-### Video: 🎥
-
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
 # Test 2 [W2->W1]
@@ -20,5 +17,4 @@ Create a Domain Group Policy that allows W1 + W2 to remote desktop between one a
 ### Test:
 
 
-
-### Video: 🎥
+## Combined Video: 🎥

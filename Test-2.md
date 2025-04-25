@@ -4,9 +4,8 @@ DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be re
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 1
-
-### Test:
+# Test 1 [DHCP1]
+Test:
 
 1. Power off _**DHCP1**_
 
@@ -18,14 +17,9 @@ DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be re
 
 `ipconfig /renew`
 
-
-***
-
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 2
-
-### Test:
+# Test 2 [DHCP 2]
 
 1. Power off _**DHCP2**_
 

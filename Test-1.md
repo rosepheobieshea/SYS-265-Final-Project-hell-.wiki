@@ -5,7 +5,6 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 # Test 1
 
-### Test:
 1. Log out 
       - W1
       - W2
@@ -27,8 +26,6 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 # Test 2
 
-
-### Test:
 1. Log out 
       - W1
       - W2
@@ -42,7 +39,8 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 5. Go to Active Directory Users & Computers
 6. Attempt to add Billy Bob to domain admins
 
-***
+🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
+
 
 ### Video: 🎥
 

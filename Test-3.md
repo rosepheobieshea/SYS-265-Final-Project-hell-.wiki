@@ -14,7 +14,7 @@ MGMT2 will be an Ansible controller system that can control your entire domain, 
 
 3. `sudo su - deployer`
 
-4 . `sudo -i` as deployer
+4. `sudo -i` as deployer
 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿

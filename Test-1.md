@@ -8,7 +8,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
       - W1
       - W2
       - MGMT1
-2. Power off DC1 **or** DC2
+2. Power off DC1 _**or**_ DC2
 3. Log in 
       - W1
       - W2

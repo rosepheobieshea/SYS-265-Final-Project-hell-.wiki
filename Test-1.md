@@ -1,7 +1,9 @@
-## Description of task:
+### Description of task:
 Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1
 
-## Test:
+***
+
+### Test:
 1. Log out 
       - W1
       - W2
@@ -15,6 +17,6 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 5. Go to Active Directory Users & Computers
 6. Attempt to add new user to the domain
 
-## Video:
+### Video:
 
 

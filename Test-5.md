@@ -4,7 +4,7 @@ MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Director
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 1
+# Test 1 [Windows Systems]
 
 ### Test:
 
@@ -14,7 +14,7 @@ MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Director
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 2
+# Test 2 [Linux System]
 
 ### Test:
 

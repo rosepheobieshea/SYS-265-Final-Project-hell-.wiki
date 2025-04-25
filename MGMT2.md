@@ -30,6 +30,11 @@ Install Ansible:
   * directory structure and testing moment
   * ![image](https://github.com/user-attachments/assets/f1ba3af1-3e9b-4e0d-9c8d-ad931a06db1b)
 
+All other Ansible Documentation:
+
+[Link](https://docs.google.com/document/d/1uE2R41eBoOpCpqhcpoA57caw3cxr2KUFkR0BBkmaAkA/edit?usp=sharing)
+
+
 ## Testing
 
 **m2 is set up as Ansible controller**

@@ -21,7 +21,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 ***
 
-### Video:
+### Video: 🎥
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
@@ -44,7 +44,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 ***
 
-### Video:
+### Video: 🎥
 
 
 

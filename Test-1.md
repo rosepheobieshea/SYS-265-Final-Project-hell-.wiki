@@ -3,7 +3,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 1
+# Test 1 [DC1]
 
 1. Log out 
       - W1
@@ -22,7 +22,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Test 2
+# Test 2 [DC2]
 
 1. Log out 
       - W1

@@ -8,7 +8,9 @@ MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Director
 
 ### Test:
 
-
+1. Log onto W1 & W2
+2. Control Panel > System and Security > System
+3. Find the domain section: "fortgoblins.local"
 
 ### Video: 🎥
 
@@ -18,6 +20,8 @@ MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Director
 
 ### Test:
 
-
+1. Log onto MGMT2
+2. `realm list`
+3. Find the domain-name section: "fortgoblins.local"
 
 ### Video: 🎥

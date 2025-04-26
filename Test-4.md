@@ -7,12 +7,12 @@ Util will be a system that you can provision with a new application via MGMT2 an
 
 ### Test:
 
-1. 
-2. 
-3. 
-
+1. View inventory.txt and cowsay.yml to display the machines affected and the tasks to be deployed
+    * inventory.txt should include util-fortgoblins as a host under rocky, but we call it by hostname since we are only deploying on the one machine
+2. Re-run tasks.yml to show success messages for all tasks. There is a "test cowsay" task so make sure there is a green output!
+    * `ansible playbook -i inventory.txt roles/cowsay.yml`
+3. SSH from m2 to util, run `cowsay "hello!"` to double check
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
 
 ### Video: 🎥

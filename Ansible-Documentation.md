@@ -89,3 +89,9 @@
       * ![image](https://github.com/user-attachments/assets/0f69c9e0-6b8a-4396-b2df-c90f96ed935a)
     * DC2 Active Directory Users and Computers
       * ![image](https://github.com/user-attachments/assets/041c7a61-7198-4110-8718-a82fe84e7020)
+* Req 5: Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util, using an Ansible playbook.
+  * ![image](https://github.com/user-attachments/assets/b0ddcb4c-ba15-41b9-920c-4a9a86e4bc02)
+  * Installs cowsay on util
+  * Verifies within the playbook, but here's another example!
+    * ![image](https://github.com/user-attachments/assets/7d17f151-8108-4aab-b22e-6d6a8362bfd5)
+  * [cowsay playbook](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/blob/main/cowsay.yml)

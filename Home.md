@@ -10,8 +10,12 @@ integration efforts to a client manager as part of user acceptance testing in a 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
 
+![Minions](https://github.com/user-attachments/assets/e76b3d48-6595-41a8-83c0-1d82c15f5ab0)
+
+🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
+
 # **Milestones**
-**Milestone 1:**
+**[Milestone 1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)**
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
 * Routing works (systems can talk to one another and route to the internet)
 * Domain Users are created
@@ -21,7 +25,7 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 <br></br>
 
-**Milestone 2:**
+**[Milestone 2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)**
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
 * Redundant Linux DHCP works
 * Ansible Controller and nodes are configured
@@ -31,7 +35,7 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 <br></br>
 
-**Final Project (Milestone 03):**
+**[Milestone 3](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone03-%E2%80%90-Documentation)**
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
 * Docker service is deployed
 * DFS based profiles
@@ -40,8 +44,6 @@ integration efforts to a client manager as part of user acceptance testing in a 
 * Group Policy completed
 * Final Documentation Complete
 ***
-
-![Minions](https://github.com/user-attachments/assets/e76b3d48-6595-41a8-83c0-1d82c15f5ab0)
 
 
 

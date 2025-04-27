@@ -12,7 +12,3 @@ Util will be a system that you can provision with a new application via MGMT2 an
 2. Re-run cowsay.yml to show success messages for all tasks. There is a "test cowsay" task so make sure there is a green output!
     * `ansible playbook -i inventory.txt roles/cowsay.yml`
 3. SSH from m2 to util, run `cowsay "hello!"` to double check
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-### Video: 🎥

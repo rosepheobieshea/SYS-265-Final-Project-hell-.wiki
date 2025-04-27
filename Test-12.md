@@ -12,7 +12,3 @@ Use Ansible to install a yum package
     * `ansible playbook -i inventory.txt roles/tasks.yml --ask-pass`
 3. SSH from m2 to util, dhcp1, and dhcp2 run `vim -h` to check if install deployed correctly
     * if successful, should return the vim help page
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-### Video: 🎥

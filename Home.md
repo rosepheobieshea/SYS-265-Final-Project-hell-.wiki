@@ -4,8 +4,8 @@ Welcome to the SYS-265 Final Project Wiki! This project was done by Rose Davis, 
 
 ## Project Overview:
 
-Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your
-integration efforts to a client manager as part of user acceptance testing in a series of milestones.
+For this project, our team built a medium-sized enterprise from scratch for a client over a period of some weeks. Our team demonstrated
+integration efforts to a client manager as part of user acceptance testing in a series of milestones. Through various GitHub features we organized and managed our documentation in a way that is digestible to the average eye.
 
 
 
@@ -23,8 +23,6 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 ***
 
-### **Project Overview**
-Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your integration efforts to a client manager as part of user acceptance testing in a series of milestones.  
 
 ***
 #### **Milestones**

@@ -1,6 +1,6 @@
 **configuring remote desktop gpo for w01 and w02**
 -------
-**setting up ou and gpo**
+### **setting up ou and gpo**
 * made sure w01 and w02 were in an ou called “computers” using aduc
 * opened group policy management from server manager > tools
 * created a new gpo under the “computers” ou called “wks remote desktop”

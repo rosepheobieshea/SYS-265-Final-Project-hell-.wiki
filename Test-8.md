@@ -6,9 +6,13 @@ Create a Domain Group Policy that allows W1 + W2 to remote desktop between one a
 
 # Test 1 [W1->W2]
 
-1.
+1. From W1, ssh into W2
+
+
+
 2.
-3.
+
+3. 
 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿

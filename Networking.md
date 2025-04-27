@@ -36,5 +36,5 @@
 | Workstation 1       | w1-fortgoblins     | 10.0.5.101/24    | Windows OS           | End-user applications                          |  |
 | Workstation 2       | w2-fortgoblins     | 10.0.5.102/24    | Windows OS           | End-user applications                          |  |
 | Management Server | m1-fortgoblins  | 10.0.5.10/24     | Windows OS           | Windows Administrative tools                           | Workstations |
-| Management Server | m2-fortgoblins  | 10.0.5.11/24     | Ubuntu Linux           | Linux Administrative tools, Ansible Controller                           | DHCP Servers |
+| Management Server | m2-fortgoblins  | 10.0.5.11/24     | Ubuntu Linux           | Linux Administrative tools, Ansible Controller                           | DHCP Servers, Other Linux Machines |
 

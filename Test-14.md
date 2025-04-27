@@ -16,8 +16,3 @@ Use Ansible to add a new Windows domain user
 5. On w1 (or any Windows computer), log in using "domain-fort-user" credentials
 
 
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-
-### Video: 🎥
-

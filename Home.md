@@ -14,19 +14,25 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-### [Devices](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Devices)
+# Final Project VMS:
 
-### [RVTM ](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Requirements-Verification-Traceability-Matrix-(RVTM))
+| Name |  LAN IP   | Description
+| :-----------: | :-----------: | ------------- |
+| fw-fortgoblins  | 10.0.5.2/24 | Network security & traffic routing |
+| dc1-fortgoblins | 10.0.5.5/24 | Primary Active Directory Domain Services |
+| dc2-fortgoblins | 10.0.5.6/24 | Redundant Active Directory Domain Services 
+| dhcp1-fortgoblins | 10.0.5.12/24 | Primary DHCP Role, Ansible Nodes |
+| dhcp2-fortgoblins | 10.0.5.13/24  Redundant DHCP Role, Ansible Node |
+| dfs1-fortgoblins  | 10.0.5.51/24 | Primary File and Storage Services, Ansible deployment
+| dfs2-fortgoblins  | 10.0.5.52/24 | Secondary File and Storage Services, Ansible deployment |
+| util-fortgoblins  | 10.0.5.14/24 | Receives applications |
+| docker-fortgoblins | 10.0.5.50/24 | Containerized Applications and Services |
+| w1-fortgoblins   | 10.0.5.101/24    | Windows Workstation |
+| w2-fortgoblins   | 10.0.5.102/24 | Windows Workstation  |
+| m1-fortgoblins  | 10.0.5.10/24   | Windows Administrative tools |
+| m2-fortgoblins  | 10.0.5.11/24   | Linux Administrative tools, Ansible Controller    
 
-### [Project Board](https://github.com/users/rosepheobieshea/projects/2)
 
-### [Issue Board](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/issues)
-
-### [Milestone 1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)
-
-### [Milestone 2](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
-
-### [Milestone 3](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone03-%E2%80%90-Documentation)
 
 # **Milestones**
 **[Milestone 1](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)**

@@ -9,7 +9,7 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-***
+
 # **Milestones**
 **Milestone 1:**
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards

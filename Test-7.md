@@ -14,9 +14,3 @@ Install docker and a wiki/application of your choice on docker (NOT WORDPRESS!)
 3. Browse to the site
 
      > http://10.0.5.50
-
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-
-### Video: 🎥

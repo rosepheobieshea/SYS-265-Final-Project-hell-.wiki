@@ -11,7 +11,3 @@ Use Ansible to install an apt-package
     * `ansible playbook -i inventory.txt roles/tasks.yml --ask-pass`
 3. On m2 (Ubuntu host), run htop -h to test if the install was successful.
     * if successful, should return the htop help page
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-### Video: 🎥

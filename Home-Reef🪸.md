@@ -1,3 +1,12 @@
+# Introduction:
+
+Welcome to the SYS-265 Final Project Wiki! This project was done by Rose Davis, Nydia Lane, Emilie Resca, and Rune Seregina in the Spring of 2025 for their Sysadmin & Net Services II class taught by Joe Eastman. 
+
+## Project Overview:
+
+Your team is going to build a medium-sized enterprise from scratch for a client over a period of some weeks. Your team will demonstrate your
+integration efforts to a client manager as part of user acceptance testing in a series of milestones.
+
 
 
  ### Table of Contents:

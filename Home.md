@@ -14,7 +14,7 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# Final Project VMS:
+# Final Project VMs:
 
 | Name |  LAN IP   | Description
 | :-----------: | :-----------: | ------------- |

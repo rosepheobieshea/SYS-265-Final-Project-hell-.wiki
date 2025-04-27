@@ -1,5 +1,7 @@
 These are all the devices in our ecosystem!
 
+# 🖥️
+
 ***
 
 ## [Networking](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking)

@@ -20,5 +20,3 @@ MGMT2 will be an Ansible controller system that can control your entire domain, 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
 
-### Video: 🎥
-

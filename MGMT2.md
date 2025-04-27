@@ -32,7 +32,7 @@ Install Ansible:
 
 All other Ansible Documentation:
 
-[Link](https://docs.google.com/document/d/1uE2R41eBoOpCpqhcpoA57caw3cxr2KUFkR0BBkmaAkA/edit?usp=sharing) <---------------------
+# [ANSIBLE DOCUMENTATION](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Ansible-Documentation)
 
 
 ## Testing

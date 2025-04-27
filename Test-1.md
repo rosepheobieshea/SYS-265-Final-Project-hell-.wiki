@@ -18,8 +18,6 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 5. Go to Active Directory Users & Computers
 6. Attempt to add Billy Bob to domain admins
 
-### Video: 🎥
-
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
 # Test 2 [DC2]
@@ -37,10 +35,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 5. Go to Active Directory Users & Computers
 6. Attempt to add Billy Bob to domain admins
 
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-
-### Video: 🎥
 
 
 

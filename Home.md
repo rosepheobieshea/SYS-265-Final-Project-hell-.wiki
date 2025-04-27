@@ -9,29 +9,8 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
 
-# **Final Project VMs:**
-
-
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
- ### Table of Contents:
- * [Networking](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking)
-  * [IP Assignments](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#ip-assignments)
-  * [Networking Diagram](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#ip-assignments)
-  * [System Table](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Networking#rvtm-table)
-* [Milestone01 - Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation)
-  * [Objectives](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation#objectives)
-  * [Build Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone01-%E2%80%90-Documentation#objectives)
-* [Milestone02 - Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
-  * [Objectives](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
-  * [Build Documentation](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/Milestone02-%E2%80%90-Documentation)
-
 ***
-
-
-***
-#### **Milestones**
+# **Milestones**
 **Milestone 1:**
 * Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones, Boards
 * Routing works (systems can talk to one another and route to the internet)

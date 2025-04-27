@@ -21,7 +21,7 @@
 #### **Networking Diagram**
 !![image](https://github.com/user-attachments/assets/7ff3ee56-0497-4089-b832-9d5de7f28caf)
 <br></br>
-#### **RVTM Table**
+#### **Device Info**
 | Component            | Hostname           | IP Address       | Operating System     | Services Provided                                  | Dependent Systems               |
 |----------------------|--------------------|------------------|----------------------|---------------------------------------------------|--------------------------------|
 | Firewall            | fw-fortgoblins     | WAN: 10.0.17.100/24 LAN: 10.0.5.2/24 | FreeBSD                  | Network security & traffic routing                 | All systems                     |

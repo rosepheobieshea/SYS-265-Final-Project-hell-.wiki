@@ -18,7 +18,7 @@ integration efforts to a client manager as part of user acceptance testing in a 
 
 | Name |  LAN IP   | Description
 | :-----------: | :-----------: | ------------- |
-| fw-fortgoblins  | 10.0.5.2/24 | PFsense Firewall |
+| [fw-fortgoblins](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/FW)  | 10.0.5.2/24 | PFsense Firewall |
 | [dc1-fortgoblins](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC1) | 10.0.5.5/24 | Primary Active Directory Domain Services |
 | [dc2-fortgoblins](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DC2) | 10.0.5.6/24 | Redundant Active Directory Domain Services |
 | [dhcp1-fortgoblins](https://github.com/rosepheobieshea/SYS-265-Final-Project-hell-/wiki/DHCP1) | 10.0.5.12/24 | Primary DHCP Role |

@@ -31,7 +31,7 @@
 | DHCP Server 2        | dhcp2-fortgoblins  | 10.0.5.13/24     | Rocky Linux  | Redundant DHCP Role, Ansible Node                             | All systems                     |
 | Distributed File Server 1        | dfs1-fortgoblins   | 10.0.5.51/24     | Microsoft Windows Server 2016  | Primary File and Storage Services, Ansible deployment               | Workstations, Management Servers |
 | Distributed File Server 2        | dfs2-fortgoblins   | 10.0.5.52/24     | Microsoft Windows Server 2016  | Secondary File and Storage Services, Ansible deployment             | Workstations, Management Servers |
-| Utility Server     | util-fortgoblins   | 10.0.5.14/24     | CentOS               | Receives applications                | Workstations, Management Servers, Potentially other systems?              |
+| Utility Server     | util-fortgoblins   | 10.0.5.14/24     | CentOS               | Receives applications                |              |
 | Docker Host       | docker-fortgoblins | 10.0.5.50/24     | Ubuntu Linux              | Containerized Applications and Services         |   |
 | Workstation 1       | w1-fortgoblins     | 10.0.5.101/24    | Windows OS           | End-user applications                          |  |
 | Workstation 2       | w2-fortgoblins     | 10.0.5.102/24    | Windows OS           | End-user applications                          |  |

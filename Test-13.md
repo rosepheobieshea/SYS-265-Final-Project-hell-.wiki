@@ -16,8 +16,3 @@ Use Ansible to add a new Linux local user. Can be an SSH user or one with a pass
     * `ssh -i ~/.ssh/id_rsa loc-fort-user@m2-fortgoblins`
 5. Password login to new user (loc-fort-user) from util to check under a different OS
 6. Check to see if user exists under /etc/passwd on dhcp1 and dhcp2 for verification
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-
-### Video: 🎥

@@ -1,18 +1,28 @@
+### **Objectives**
 
+Incorporating GitHub features
 
-* Incorporating the following GitHub features: Wiki, Issues, Labels, Milestones and Boards
+* Wiki
 
-* Docker service is deployed
+* Issues
 
-* DFS based profiles
+* Labels
 
-* Ansible Services
+* Milestones
 
-* Ansible Users
+* Boards
 
-* Group Policy completed
+Docker service is deployed
 
-* Final Documentation Complete
+DFS based profiles
+
+Ansible Services
+
+Ansible Users
+
+Group Policy completed
+
+Final Documentation Complete
 
 
 

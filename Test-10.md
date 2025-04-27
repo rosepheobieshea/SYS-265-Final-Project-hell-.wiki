@@ -17,7 +17,3 @@ Create a Domain group policy that moves W1 and W2 user profiles and home directo
 1.
 2.
 3.
-
-🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿
-
-## Combined Video: 🎥
